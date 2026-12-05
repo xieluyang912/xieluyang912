@@ -19,6 +19,7 @@
 ![Static Badge](https://img.shields.io/badge/deepseek-harness-blue?logo=deepseek)
 ![Static Badge](https://img.shields.io/badge/claude-code-orange?logo=claude)
 
+[![IP 信息卡片](https://card.net.coffee/v1/card.svg?style=anime-sky&sticker=unicorn&w=480)](https://ip.net.coffee/ip/ "查看 IP")
 
 </div>
 <!--
